@@ -1,0 +1,16 @@
+{
+  "login": {
+    "login_txt": "Đăng nhập",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "language": "Ngôn ngữ",
+    "lang_vi": "Tiếng Việt",
+    "lang_us": "Tiếng Anh",
+    "cancel": "Hủy",
+    "save": "Lưu"
+  },
+  "error": {
+    "msg_empty": "{} không được bỏ trống",
+    "msg_invalid": "{} không hợp lệ"
+  }
+}

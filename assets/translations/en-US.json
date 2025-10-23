@@ -1,0 +1,16 @@
+{
+  "login": {
+    "login_txt": "Login",
+    "username": "Username",
+    "password": "Password",
+    "language": "Language",
+    "lang_vi": "Vietnamese",
+    "lang_us": "English",
+    "cancel": "cancel",
+    "save": "save"
+  },
+  "error": {
+    "msg_empty": "{} is required",
+    "msg_invalid": "{} is invalid"
+  }
+}
